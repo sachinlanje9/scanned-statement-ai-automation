@@ -15,5 +15,5 @@ Every detail was typed by hand from the scan, and a regex template was written f
 
 - Claude looks at the page and returns the details in the same order as the form.
 - It lists the table columns from left to right. The template is built from this list, so no regex is written by hand.
-- It leaves a detail empty when it isn't printed.
+- It leaves a detail empty when it isn't printed, and says clearly if a required value is missing.
 - It points out anything that needs attention, such as a tilted page or a name split across two lines.
