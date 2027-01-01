@@ -91,3 +91,13 @@ Process mapping · Process improvement · Prompt writing · AI-assisted data ext
 Data validation · Root-cause analysis · Documentation
 
 **Tools:** Claude, Claude browser extension
+
+## Supporting files
+
+| File | Purpose |
+|---|---|
+| `step1_open_scan.md` … `step5_approve.md` | One file per step, in order: who does it, input, output and what happens |
+| `claude_instructions.md` | The instructions given to Claude for reading a scan |
+| `review_checklist.md` | What a person checks before approving |
+
+No code or data is included in this repository.
